@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: Forever Threat
+## Notes: A tiny threat meter: you, your pet and your group on your target, in class colours with class icons, closest to pulling aggro first. /fthreat
+## Author: Tarolg
+## Category: Combat
+## Version: 0.17.0
+## SavedVariables: ForeverThreatDB
+## OptionalDeps: ForeverSettings
+## X-Curse-Project-ID: 1724508
+## IconTexture: Interface\AddOns\ForeverThreat\Media\Logo
+## AddonCompartmentFunc: ForeverThreat_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: ForeverThreat_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: ForeverThreat_OnAddonCompartmentLeave
+
+FlatMenu.lua
+PreviewKit.lua
+PanelKit.lua
+PageKit.lua
+SaveGuard.lua
+MinimapButtonKit.lua
+Threat.lua
+Core.lua
+Settings.lua

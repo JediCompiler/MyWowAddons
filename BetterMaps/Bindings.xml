@@ -1,0 +1,26 @@
+<Bindings>
+	<Binding name="BETTERMAPS_TERRAIN_TOGGLE" header="BETTERMAPS" category="ADDONS">
+		BetterMaps_ToggleTerrain()
+	</Binding>
+	<Binding name="BETTERMAPS_LOCATE" category="ADDONS">
+		BetterMaps_Locate()
+	</Binding>
+	<Binding name="BETTERMAPS_FOLLOW" category="ADDONS">
+		BetterMaps_Follow()
+	</Binding>
+	<Binding name="BETTERMAPS_DUNGEON_WORLD" category="ADDONS">
+		BetterMaps_ToggleDungeonWorld()
+	</Binding>
+	<Binding name="BETTERMAPS_SCROLL_UP" category="ADDONS">
+		BetterMaps_ScrollUp()
+	</Binding>
+	<Binding name="BETTERMAPS_SCROLL_DOWN" category="ADDONS">
+		BetterMaps_ScrollDown()
+	</Binding>
+	<Binding name="BETTERMAPS_PAGE_UP" category="ADDONS">
+		BetterMaps_PageUp()
+	</Binding>
+	<Binding name="BETTERMAPS_PAGE_DOWN" category="ADDONS">
+		BetterMaps_PageDown()
+	</Binding>
+</Bindings>

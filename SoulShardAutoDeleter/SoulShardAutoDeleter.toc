@@ -1,0 +1,11 @@
+## Interface: 16001, 120100
+## Title: Soul Shard Auto Deleter
+## Notes: Warlocks: set how many Soul Shards to keep and the extras are deleted automatically as you play. Does nothing on other classes.
+## Author: Maggew
+## Version: 1.1.1
+## SavedVariables: SoulShardAutoDeleterDB
+## Category-enUS: Inventory
+## IconTexture: Interface\Icons\INV_Misc_Gem_Amethyst_02
+## X-Keywords: soul shard, warlock, delete soul shards, soul shard cap, soul bag, soul pouch, bag space, auto delete
+
+SoulShardAutoDeleter.lua

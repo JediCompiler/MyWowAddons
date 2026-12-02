@@ -1,0 +1,41 @@
+## Interface: 11509, 20506, 16001
+## Title: |cffb48cffSpoken|r Audio: Quests - Shared
+## Notes: Narrated quests and gossip from the Vanilla era, for Spoken Quests.|n|nIt's OK for this addon to appear "disabled" or "out of date", it's compatible with any client and Spoken Quests will load it even if it's disabled or out of date.
+## Version: 2.7.3
+## IconTexture: Interface\AddOns\SpokenQuestsAudioShared\icon.tga
+## LoadOnDemand: 1
+## Group: Spoken
+## X-Part-Of: Spoken
+## X-Child-Of: Spoken_Quests
+## X-SpokenQuests-DataModule-Version: 1
+## X-SpokenQuests-DataModule-Priority: 100
+## X-VoiceOver-DataModule-Version: 1
+## X-VoiceOver-DataModule-Priority: 100
+
+Module.lua
+
+generated\body_model_lookups.lua
+generated\followup_lookups.lua
+generated\item_name_lookups.lua
+generated\line_text_table.lua
+generated\npc_bodies_lookups.lua
+generated\npc_body_followup_lookups.lua
+generated\npc_body_gossip_file_lookups.lua
+generated\npc_body_quest_file_lookups.lua
+generated\npc_name_lookups.lua
+generated\npc_quest_file_lookups.lua
+generated\npc_sex_followup_lookups.lua
+generated\npc_sex_gossip_file_lookups.lua
+generated\npc_sex_lookups.lua
+generated\npc_sex_quest_file_lookups.lua
+generated\object_name_lookups.lua
+generated\object_quest_file_lookups.lua
+generated\quest_id_lookups.lua
+generated\quest_wording_lookups.lua
+generated\questlog_item_lookups.lua
+generated\questlog_npc_lookups.lua
+generated\questlog_object_lookups.lua
+generated\sound_length_table.lua
+generated\text_table.lua
+generated\title_table.lua
+generated\word_times_table.lua

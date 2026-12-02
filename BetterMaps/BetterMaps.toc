@@ -1,0 +1,91 @@
+## Interface: 16001, 120100
+## Title: BetterMaps
+## Notes: World map extras: flight points with status and flight timer bar, finer zoom, terrain and cave maps, darkened unexplored areas, map follows you into cities, waypoints with arrow and group sharing, transports, dungeon entrances, graveyards, zone passage arrows and instance maps with bosses, notes and quests.
+## Notes-deDE: Extras für die Weltkarte: Flugpunkte mit Stand und Flugzeiten-Leiste, feinerer Zoom, Gelände- und Höhlenkarten, abgedunkelte unerforschte Gebiete, Karte folgt dir in Städte, Wegpunkte mit Pfeil und Teilen in der Gruppe, Transporte, Instanzeingänge, Friedhöfe, Zonenübergangs-Pfeile und Instanzkarten mit Bossen, Notizen und Quests.
+## Notes-frFR: Extras pour la carte du monde : points de vol avec statut et barre de durée de vol, zoom affiné, cartes du terrain et des grottes, zones inexplorées assombries, carte qui vous suit dans les villes, points de repère avec flèche et partage en groupe, transports, entrées d'instance, cimetières, flèches de passage de zone et cartes d'instance avec boss, notes et quêtes.
+## Notes-esES: Extras para el mapa del mundo: puntos de vuelo con su estado y barra de tiempo de vuelo, zoom más fino, mapas de terreno y de cuevas, zonas inexploradas oscurecidas, el mapa te sigue a las ciudades, puntos de ruta con flecha y para compartir en grupo, transportes, entradas de mazmorras, cementerios, flechas de paso de zona y mapas de instancia con jefes, notas y misiones.
+## Notes-esMX: Extras para el mapa del mundo: puntos de vuelo con su estado y barra de tiempo de vuelo, zoom más fino, mapas de terreno y de cuevas, zonas inexploradas oscurecidas, el mapa te sigue a las ciudades, puntos de ruta con flecha y para compartir en grupo, transportes, entradas de mazmorras, cementerios, flechas de paso de zona y mapas de instancia con jefes, notas y misiones.
+## Notes-ruRU: Дополнения к карте мира: точки полёта со статусом и полосой времени полёта, более точный масштаб, карты местности и пещер, затемнённые неисследованные области, карта следует за вами в города, путевые точки со стрелкой и обменом в группе, транспорт, входы в подземелья, кладбища, стрелки переходов между зонами и карты подземелий с боссами, заметками и заданиями.
+## Notes-ptBR: Extras para o mapa-múndi: pontos de voo com status e barra de tempo de voo, zoom mais fino, mapas de terreno e de cavernas, áreas inexploradas escurecidas, mapa que segue você até as cidades, pontos de referência com seta e compartilhamento em grupo, transportes, entradas de masmorras, cemitérios, setas de passagem entre zonas e mapas de instâncias com chefes, notas e missões.
+## Notes-itIT: Extra per la mappa del mondo: punti di volo con stato e barra del tempo di volo, zoom più fine, mappe del terreno e delle grotte, aree inesplorate scurite, la mappa ti segue nelle città, punti di riferimento con freccia e condivisione nel gruppo, trasporti, ingressi delle istanze, cimiteri, frecce di passaggio tra zone e mappe delle istanze con boss, note e missioni.
+## Notes-koKR: 세계 지도 기능 확장: 상태가 표시되는 비행 지점과 비행 시간 막대, 세밀한 확대, 지형 및 동굴 지도, 어둡게 표시되는 미탐험 지역, 도시로 따라오는 지도, 화살표와 파티 공유를 지원하는 경로 지점, 교통수단, 던전 입구, 무덤, 지역 통로 화살표, 우두머리·메모·퀘스트가 있는 인스턴스 지도.
+## Notes-zhCN: 世界地图增强：带状态的飞行点、飞行时间条、更细的缩放、地形和洞穴地图、变暗的未探索区域、地图跟随你进入城市、带箭头和队伍共享的路径点、交通工具、地下城入口、墓地、区域通道箭头，以及带首领、笔记和任务的副本地图。
+## Notes-zhTW: 世界地圖增強：顯示狀態的飛行點、飛行時間條、更細的縮放、地形與洞穴地圖、變暗的未探索區域、地圖跟隨你進入城市、附箭頭與隊伍分享的路徑點、交通工具、地城入口、墓地、區域通道箭頭，以及附有首領、註記與任務的副本地圖。
+## Author: Atommoehre
+## Version: 1.36.3
+## SavedVariables: BetterMapsDB
+## SavedVariablesPerCharacter: BetterMapsCharDB
+## IconTexture: Interface\Icons\INV_Misc_Map_01
+## AddonCompartmentFunc: BetterMaps_OnAddonCompartmentClick
+## OptionalDeps: GuildAtlas, LibStub, CallbackHandler-1.0, LibDataBroker-1.1, LibDBIcon-1.0, BetterSync-1.0, BetterScroll-1.0
+## X-Embeds: LibStub, CallbackHandler-1.0, LibDataBroker-1.1, LibDBIcon-1.0, BetterSync-1.0, BetterScroll-1.0
+
+Libs\LibStub\LibStub.lua
+Libs\BetterScroll\BetterScroll.lua
+Libs\BetterSync\BetterSync.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+Locales.lua
+Locales\enUS.lua
+Locales\deDE.lua
+Locales\frFR.lua
+Locales\esES.lua
+Locales\ruRU.lua
+Locales\ptBR.lua
+Locales\itIT.lua
+Locales\koKR.lua
+Locales\zhCN.lua
+Locales\zhTW.lua
+ErrorLog.lua
+Core.lua
+Perf.lua
+MapDriver.lua
+FlightTimesData.lua
+FlightTimes.lua
+MapZoom.lua
+MapSwitch.lua
+MapTiles.lua
+MapWalkData.lua
+MapWalk.lua
+MapEmbeds.lua
+MapZoneLabels.lua
+MapOutlines.lua
+MapTerrain.lua
+MapPreload.lua
+MapLocate.lua
+MapArrow.lua
+MapLabels.lua
+MapExploration.lua
+MapExplore.lua
+MapResize.lua
+MapBlackout.lua
+MapCaves.lua
+CaveMaps.lua
+MapInstances.lua
+MapJournalArt.lua
+MapRoomsSeen.lua
+MapBosses.lua
+MapBossSpots.lua
+MapBossLoot.lua
+MapQuests.lua
+MapQuestsLearned.lua
+MapQuestScan.lua
+InstanceMaps.lua
+InstanceQuests.lua
+QuestFinder.lua
+EncounterData.lua
+MapDungeonView.lua
+MapPoints.lua
+MapZones.lua
+Waypoints.lua
+MapRoute.lua
+WaypointCommand.lua
+MapPOI.lua
+MapZoneInfo.lua
+Graveyards.lua
+MapPassages.lua
+Passages.lua
+Hub.lua
+HubSearch.lua
+Sync.lua
