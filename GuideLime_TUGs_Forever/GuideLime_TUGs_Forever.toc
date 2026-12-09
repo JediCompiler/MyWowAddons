@@ -1,0 +1,104 @@
+## Title: Guidelime_TUGs
+## Author: TUGs | The Unprofessional Gamer
+## Version: 1.43
+## Interface: 16001
+## Dependencies: Guidelime
+## Notes: The Ultimate (Leveling) Guide
+
+
+
+TUGs\Alliance\1-6 Coldridge Valley.lua
+TUGs\Alliance\1-6 Northshire.lua
+TUGs\Alliance\1-6 Shadowglen.lua
+TUGs\Alliance\1-6 Skyborne.lua
+
+TUGs\Alliance\6-9 Dun Morogh.lua
+TUGs\Alliance\6-9 Elwynn Forest.lua
+TUGs\Alliance\6-11 Teldrassil.lua
+TUGs\Alliance\6-12 Skyborne.lua
+
+TUGs\Alliance\9-11 Dun Morogh&Loch Modan.lua
+TUGs\Alliance\11-14 Darkshore.lua
+TUGs\Alliance\14-15 Westfall.lua
+TUGs\Alliance\15-16 Halls of Thanes.lua
+TUGs\Alliance\16-18 Loch Modan.lua
+TUGs\Alliance\18-20 Darkshore.lua
+TUGs\Alliance\20-22 Ruins of Lordaeron&Deadmines.lua
+TUGs\Alliance\22-23 Redridge Mountains.lua
+TUGs\Alliance\23-24 Ashenvale.lua
+TUGs\Alliance\24-25 Duskwood.lua
+TUGs\Alliance\25-26 Stockades.lua
+TUGs\Alliance\26-27 Redridge Mountains.lua
+TUGs\Alliance\27-28 Ashenvale.lua
+TUGs\Alliance\28-29 Blackfathom Depths.lua
+TUGs\Alliance\29-30 Wetlands.lua
+TUGs\Alliance\30-31 Duskwood.lua
+TUGs\Alliance\31-32 Wetlands.lua
+TUGs\Alliance\32-33 Excavation Site.lua
+TUGs\Alliance\32-33 Stranglethorn Vale.lua
+TUGs\Alliance\33-34 Gnomeregan.lua
+TUGs\Alliance\34-35 Ashenvale.lua
+
+TUGs\Alliance\36-37Arathi.lua
+TUGs\Alliance\38-39Dustwallow Marsh,STV.lua
+TUGs\Alliance\40-43Badlands,Uldaman.lua
+TUGs\Alliance\41-44Tanaris,STV.lua
+TUGs\Alliance\44-45Feralas.lua
+TUGs\Alliance\45-47Tanaris,Hinterlands.lua
+TUGs\Alliance\47-49Searing Gorge.lua
+TUGs\Alliance\49-51Un'Goro.lua
+TUGs\Alliance\52-53Felwood.lua
+TUGs\Alliance\55-56BS,WPL.lua
+TUGs\Alliance\56-60WPL,EPL,BS.lua
+
+
+TUGs\Horde\1-6 Deathknell.lua
+TUGs\Horde\1-6 Mulgore.lua
+TUGs\Horde\1-6 Valley of Trials.lua
+TUGs\Horde\1-6 Skyborne.lua
+
+
+TUGs\Horde\6-9 Durotar.lua
+TUGs\Horde\6-9 Mulgore.lua
+TUGs\Horde\6-10 Tirisfal Glades.lua
+TUGs\Horde\6-12 Skyborne.lua
+TUGs\Horde\9-12 Orgrimmar.lua
+TUGs\Horde\10-12 Silverpine Forest.lua
+
+TUGs\Horde\12-14 The Barrens.lua
+TUGs\Horde\14-16 Ragefire Chasm.lua
+TUGs\Horde\16-18 Ruins of Lordaeron.lua
+TUGs\Horde\18-20 The Barrens.lua
+TUGs\Horde\20-22 Wailing Caverns.lua
+TUGs\Horde\22-24 Hillsbrad Foothills.lua
+TUGs\Horde\24-25 Shadowfang Keep.lua
+TUGs\Horde\25-26 Ashenvale.lua
+TUGs\Horde\26-27 Blackfathom Deep.lua
+TUGs\Horde\27-29 The Barrens.lua
+TUGs\Horde\29-30 Excavation Site.lua
+TUGs\Horde\30-31 Razorfen Kraul.lua
+TUGs\Horde\31-32 Thousand Needles.lua
+TUGs\Horde\32 Gnomeregan.lua
+TUGs\Horde\33-34 Stranglethorn Vale.lua
+TUGs\Horde\34-35 Dalaran City.lua
+TUGs\Horde\36-39 Desolace.lua
+
+
+
+
+TUGs\Horde\39-41 Part.lua
+TUGs\Horde\41-43 Part.lua
+TUGs\Horde\43-45 Part.lua
+TUGs\Horde\45-48 Part.lua
+TUGs\Horde\48-51 Part.lua
+TUGs\Horde\51-53 Part.lua
+TUGs\Horde\53-55 Part.lua
+TUGs\Horde\55-56 Part.lua
+TUGs\Horde\56-58 Part.lua
+TUGs\Horde\58-60 Part.lua
+
+TUGs\General.lua
+TUGs\Leveling ShoppingList.lua
+
+
+TUGs\Professions\Tailoring.lua

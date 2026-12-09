@@ -1,0 +1,18 @@
+tag 301cf093a4d886ab2cb5676b4f7edc58cd8875d9 v6.026
+Author:	max-ri <max_r_@web.de>
+Date:	Sat Nov 21 22:33:25 2026 +0100
+
+v6.026
+
+commit ef6a82bcd92fd2c628c48b6c65e8662c771ce686
+Author: max-ri <max_r_@web.de>
+Date:   Sat Nov 21 22:33:24 2026 +0100
+
+    v6.026
+
+commit 731127d29960d74b2770ebb4de71fd07ed94eeba
+Author: Borick <51713394+max-ri@users.noreply.github.com>
+Date:   Sat Nov 21 22:33:08 2026 +0100
+
+    improved quest auto accept/turn in behavior
+

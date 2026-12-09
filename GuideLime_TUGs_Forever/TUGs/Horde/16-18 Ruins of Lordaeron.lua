@@ -1,0 +1,42 @@
+Guidelime.registerGuide(
+[[
+[GA Horde]
+[N16-18 Ruins of Lordaeron]
+[NX18-20 The Barrens]
+[D This guide was written by TUGs and is totally free.]
+Do this guide only if you did not follow 12-14 The Barrens
+FYI: There are 4 quests outside and 2 inside. One drops from "The Baron" and The Crest can spawn in 4 different areas.
+Accept: [QA92422]
+Accept: [QA92421]
+Accept: [QA95216]
+Fly to [F Silverpine Forest]
+Accept: [QA92401]
+Fly to [F Undercity]
+Do: [QC95216]
+Do: [QC92421]
+Accept: [QA95204]
+Accept: [QA97288]
+Do: [QC92422]
+Do: [QC92401]
+TurnIn: [QT92422]
+TurnIn: [QT92421]
+TurnIn: [QT95216]
+TurnIn: [QT97288]
+Accept: [QA97289]
+TurnIn: [QT97289]
+Accept: [QA97290]
+TurnIn: [QT97290]
+Accept: [QA97291]
+Do: [QC97291,2]
+Do: [QC97291,3]
+TurnIn: [QT95204]
+Next to the last quest-turnin is the NPC where you can turnin your books you have been collecting so far.
+Do: [QC97291]
+TurnIn: [QT97291]
+Accept: [QA97292]
+Do: [QC97292]
+TurnIn: [QT97292]
+Fly to [F Silverpine Forest]
+TurnIn: [QT92401]
+Thanks for using my guide. If it helped you and you "want to give back a little": There is a Paypal-Link on curseforge. Thanks <3
+]], "TUGs The Ultimate (Leveling) Guides")
